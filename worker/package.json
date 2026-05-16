@@ -1,0 +1,22 @@
+{
+  "name": "api-arab-worker",
+  "version": "1.0.0",
+  "description": "API.Arab Cloudflare Worker - Real API Generation Platform",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "init-db": "wrangler d1 execute api-arab-db --file=../schema.sql",
+    "seed": "wrangler d1 execute api-arab-db --command=\"SELECT * FROM plans;\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "itty-router": "^4.0.23",
+    "jsonwebtoken": "^9.0.2",
+    "ulid": "^2.3.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
